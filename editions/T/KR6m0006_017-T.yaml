@@ -8,8 +8,8 @@ body:
   hash: sha256:d733e2445df5ebf0873fd7b4ea6cf25cedbae0ccbb4c0cb61a62d6eca028871e
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 中觀論疏卷第八末, id: KR6m0006_T_008b-juan-start, juan_n: 008b, jhead: 中觀論疏卷第八末}
-  - {type: 品, offset: 4, content: 18 法品(八末), id: KR6m0006_T_008b-mulu-1, level: '1'}
-  - {type: 品, offset: 9924, content: 19 時品(八末), id: KR6m0006_T_008b-mulu-2, level: '1'}
+  - {type: 'cbeta:mulu', offset: 4, content: 18 法品(八末), id: KR6m0006_T_008b-mulu-1, level: '1', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 9924, content: 19 時品(八末), id: KR6m0006_T_008b-mulu-2, level: '1', mulu_type: 品}
   - {type: 'cbeta:juan-end', offset: 12314, content: 中觀論疏卷第八末終, id: KR6m0006_T_008b-juan-end, juan_n: 008b, jhead: 中觀論疏卷第八末終}
 metadata:
   title: 中觀論疏
@@ -19,4 +19,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T42/T42n1824.xml
     old_id: T42n1824
-hash: sha256:e1cd3b2a841240e8585e6d8f95e59060d60a907c1ef5b6800b891370c91e97c7
+hash: sha256:8bd454d884e44df9bfb594c4ce8e15f6738a51a13b7be98d6f7e05fbd3662fd0

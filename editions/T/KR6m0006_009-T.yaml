@@ -8,8 +8,8 @@ body:
   hash: sha256:696149feada85d3e1d357605ad8dac1ab77239b7319ddb24bf858acb9134bd0e
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 中觀論疏卷第四末, id: KR6m0006_T_004b-juan-start, juan_n: 004b, jhead: 中觀論疏卷第四末}
-  - {type: 品, offset: 4, content: 3 六情品(四末), id: KR6m0006_T_004b-mulu-1, level: '1'}
-  - {type: 品, offset: 5647, content: 4 五陰品(四末), id: KR6m0006_T_004b-mulu-2, level: '1'}
+  - {type: 'cbeta:mulu', offset: 4, content: 3 六情品(四末), id: KR6m0006_T_004b-mulu-1, level: '1', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 5647, content: 4 五陰品(四末), id: KR6m0006_T_004b-mulu-2, level: '1', mulu_type: 品}
   - {type: 'cbeta:juan-end', offset: 11372, content: 中觀論疏卷第四末, id: KR6m0006_T_004b-juan-end, juan_n: 004b, jhead: 中觀論疏卷第四末}
 metadata:
   title: 中觀論疏
@@ -19,4 +19,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T42/T42n1824.xml
     old_id: T42n1824
-hash: sha256:a250813f1e1c1af55b830c9cdfa49346360d6f2376f8e3ec8259f03ac520f5e3
+hash: sha256:6f94453b0d5699d0d35989dde37b6712678c887d31f1102b564b6d0faeb4f696

@@ -8,9 +8,9 @@ body:
   hash: sha256:470e1345b620771db83ed51318e66d43ef6be60663c84cbdffdd095298fa4bde
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 中觀論疏卷第七末, id: KR6m0006_T_007b-juan-start, juan_n: 007b, jhead: 中觀論疏卷第七末}
-  - {type: 品, offset: 4, content: 14 合品(七末), id: KR6m0006_T_007b-mulu-1, level: '1'}
-  - {type: 品, offset: 3668, content: 15 有無品(七末), id: KR6m0006_T_007b-mulu-2, level: '1'}
-  - {type: 品, offset: 6568, content: 16 縛解品(七末), id: KR6m0006_T_007b-mulu-3, level: '1'}
+  - {type: 'cbeta:mulu', offset: 4, content: 14 合品(七末), id: KR6m0006_T_007b-mulu-1, level: '1', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 3668, content: 15 有無品(七末), id: KR6m0006_T_007b-mulu-2, level: '1', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 6568, content: 16 縛解品(七末), id: KR6m0006_T_007b-mulu-3, level: '1', mulu_type: 品}
   - {type: 'cbeta:juan-end', offset: 10218, content: 中觀論疏卷第七末, id: KR6m0006_T_007b-juan-end, juan_n: 007b, jhead: 中觀論疏卷第七末}
 metadata:
   title: 中觀論疏
@@ -20,4 +20,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T42/T42n1824.xml
     old_id: T42n1824
-hash: sha256:3a57a4086fb06a6036ba0fb0cf4e9116abbb4dec4cadec0ca9925234a92db5e6
+hash: sha256:8ad2bf8cf7fcafab42e60539f4ee4db0baa850e32cf37b5139963209d0e1a0af

@@ -8,9 +8,9 @@ body:
   hash: sha256:adcf9390cb491d81b4338b88e9ecfadd19a48248292cc5e81bf8c56f26679f27
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 中觀論疏卷第六本, id: KR6m0006_T_006a-juan-start, juan_n: 006a, jhead: 中觀論疏卷第六本}
-  - {type: 品, offset: 4, content: 8 作者品(六本), id: KR6m0006_T_006a-mulu-1, level: '1'}
-  - {type: 品, offset: 4159, content: 9 本住品(六本), id: KR6m0006_T_006a-mulu-2, level: '1'}
-  - {type: 品, offset: 7943, content: 10 燃可燃品(六本-六末), id: KR6m0006_T_006a-mulu-3, level: '1'}
+  - {type: 'cbeta:mulu', offset: 4, content: 8 作者品(六本), id: KR6m0006_T_006a-mulu-1, level: '1', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 4159, content: 9 本住品(六本), id: KR6m0006_T_006a-mulu-2, level: '1', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 7943, content: 10 燃可燃品(六本-六末), id: KR6m0006_T_006a-mulu-3, level: '1', mulu_type: 品}
   - {type: 'cbeta:juan-end', offset: 9720, content: 中觀論疏卷第六本畢, id: KR6m0006_T_006a-juan-end, juan_n: 006a, jhead: 中觀論疏卷第六本畢}
 metadata:
   title: 中觀論疏
@@ -20,4 +20,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T42/T42n1824.xml
     old_id: T42n1824
-hash: sha256:15a50537c204488ec2128a89a7c1926688d876c929588f69c36c633e47619df9
+hash: sha256:28c9a65846e581fb54012538e1a97265408bc24f4259cbd51e5c8492324d6331

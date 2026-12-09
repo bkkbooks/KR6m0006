@@ -8,8 +8,8 @@ body:
   hash: sha256:7e18183375e50de94dc97a4eea17b1faa574ed34fa04caddc4b291a60b4e0975
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 中觀論疏卷第九末, id: KR6m0006_T_009b-juan-start, juan_n: 009b, jhead: 中觀論疏卷第九末}
-  - {type: 品, offset: 4, content: 22 如來品(九末), id: KR6m0006_T_009b-mulu-1, level: '1'}
-  - {type: 品, offset: 7204, content: 23 觀顛倒品(九末), id: KR6m0006_T_009b-mulu-2, level: '1'}
+  - {type: 'cbeta:mulu', offset: 4, content: 22 如來品(九末), id: KR6m0006_T_009b-mulu-1, level: '1', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 7204, content: 23 觀顛倒品(九末), id: KR6m0006_T_009b-mulu-2, level: '1', mulu_type: 品}
   - {type: 'cbeta:juan-end', offset: 13171, content: 中觀論疏卷第九末終, id: KR6m0006_T_009b-juan-end, juan_n: 009b, jhead: 中觀論疏卷第九末終}
 metadata:
   title: 中觀論疏
@@ -19,4 +19,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T42/T42n1824.xml
     old_id: T42n1824
-hash: sha256:453a1495cbe50a07af5a24bf5b7ecb25beaaef635963714d23fa10196fe5dbf4
+hash: sha256:ea31f174f443b64202dc51cfed68ae02d24cd6135db0d773f763c7b6febe1223

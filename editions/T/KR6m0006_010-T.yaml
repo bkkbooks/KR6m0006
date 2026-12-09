@@ -8,9 +8,9 @@ body:
   hash: sha256:140830d68d621645f2853426f4bce33f534e8ca318ad2b54f4227ec90b68cf81
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 中觀論疏卷第五本, id: KR6m0006_T_005a-juan-start, juan_n: 005a, jhead: 中觀論疏卷第五本}
-  - {type: 品, offset: 4, content: 5 六種品(五本), id: KR6m0006_T_005a-mulu-1, level: '1'}
-  - {type: 品, offset: 5313, content: 6 染染者品(五本), id: KR6m0006_T_005a-mulu-2, level: '1'}
-  - {type: 品, offset: 10468, content: 7 三相品(五本-五末), id: KR6m0006_T_005a-mulu-3, level: '1'}
+  - {type: 'cbeta:mulu', offset: 4, content: 5 六種品(五本), id: KR6m0006_T_005a-mulu-1, level: '1', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 5313, content: 6 染染者品(五本), id: KR6m0006_T_005a-mulu-2, level: '1', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 10468, content: 7 三相品(五本-五末), id: KR6m0006_T_005a-mulu-3, level: '1', mulu_type: 品}
   - {type: 'cbeta:juan-end', offset: 13353, content: 中觀論疏卷第五本, id: KR6m0006_T_005a-juan-end, juan_n: 005a, jhead: 中觀論疏卷第五本}
 metadata:
   title: 中觀論疏
@@ -20,4 +20,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T42/T42n1824.xml
     old_id: T42n1824
-hash: sha256:699a5db82e0a7ceb9a2255f0a7fdbb20912604276a011950cdf404dc30b8cc31
+hash: sha256:6729f8c15320b9d4030d7ee2f63ef760060391c8ead0d9e5a4c218e369be364f

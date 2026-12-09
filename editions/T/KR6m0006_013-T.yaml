@@ -8,7 +8,7 @@ body:
   hash: sha256:7a8d0f503e257d096036408b4deb6e3cdbcd52d76ca3f44e6abfeae51bb15cb9
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 中觀論疏卷第六末, id: KR6m0006_T_006b-juan-start, juan_n: 006b, jhead: 中觀論疏卷第六末}
-  - {type: 品, offset: 6866, content: 11 本際品(六末), id: KR6m0006_T_006b-mulu-1, level: '1'}
+  - {type: 'cbeta:mulu', offset: 6866, content: 11 本際品(六末), id: KR6m0006_T_006b-mulu-1, level: '1', mulu_type: 品}
   - {type: 'cbeta:juan-end', offset: 9697, content: 中觀論疏卷第六末畢, id: KR6m0006_T_006b-juan-end, juan_n: 006b, jhead: 中觀論疏卷第六末畢}
 metadata:
   title: 中觀論疏
@@ -18,4 +18,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T42/T42n1824.xml
     old_id: T42n1824
-hash: sha256:855b44baf63c878ffc4b4d00c38ba29038fb8033239fe63887eec4334df58145
+hash: sha256:c5373ee2309205082a8ce6da564c94e50775e04130dde643d7bfae45b9577f4b

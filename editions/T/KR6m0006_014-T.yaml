@@ -8,8 +8,8 @@ body:
   hash: sha256:33f6d0170ff6ea9048948475849798d4abb9108d58b41d57e3ce419a27932050
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 中觀論疏卷第七本, id: KR6m0006_T_007a-juan-start, juan_n: 007a, jhead: 中觀論疏卷第七本}
-  - {type: 品, offset: 4, content: 12 苦品(七本), id: KR6m0006_T_007a-mulu-1, level: '1'}
-  - {type: 品, offset: 2578, content: 13 行品(七本), id: KR6m0006_T_007a-mulu-2, level: '1'}
+  - {type: 'cbeta:mulu', offset: 4, content: 12 苦品(七本), id: KR6m0006_T_007a-mulu-1, level: '1', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 2578, content: 13 行品(七本), id: KR6m0006_T_007a-mulu-2, level: '1', mulu_type: 品}
   - {type: 'cbeta:juan-end', offset: 9351, content: 中觀論疏卷第七本, id: KR6m0006_T_007a-juan-end, juan_n: 007a, jhead: 中觀論疏卷第七本}
 metadata:
   title: 中觀論疏
@@ -19,4 +19,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T42/T42n1824.xml
     old_id: T42n1824
-hash: sha256:089e6dd8aa2e9803d79b6c509d8b343fd49b766ed72416df5f2088a4cda0e597
+hash: sha256:e53e9cba64e54a99e28c6de75f3750546ce98f8bfd2e3840a040059ba80e7190
